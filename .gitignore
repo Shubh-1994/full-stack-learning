@@ -1,0 +1,43 @@
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- IDE / editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+*.egg-info/
+dist/
+build/
+
+# --- Node / Frontend ---
+node_modules/
+dist/
+.vite/
+*.log
+npm-debug.log*
+
+# --- Environment / secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Terraform ---
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# --- GCP keys (never commit) ---
+*-sa-key.json
+service-account*.json
